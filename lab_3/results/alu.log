@@ -1,0 +1,53 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 10, 2026 at 16:07:42 EST
+xrun
+	-l results/alu.log
+	riscv_pkg.sv
+	riscv_adder.sv
+	riscv_alu.sv
+	riscv_alu_tb.sv
+file: riscv_adder.sv
+	module worklib.riscv_adder:sv
+		errors: 0, warnings: 0
+file: riscv_alu.sv
+	module worklib.riscv_alu:sv
+		errors: 0, warnings: 0
+file: riscv_alu_tb.sv
+	module worklib.riscv_alu_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.riscv_pkg:sv (package)
+		worklib.riscv_alu_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_adder:sv <0x5d8e5dc7>
+			streams:   2, words:   813
+		worklib.riscv_alu:sv <0x06d6a73a>
+			streams:   4, words:  1860
+		worklib.riscv_alu_tb:sv <0x5d122773>
+			streams:   7, words: 11175
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 3       3
+		Verilog packages:        1       1
+		Registers:              44      44
+		Scalar wires:            3       -
+		Vectored wires:         10       -
+		Always blocks:           3       3
+		Initial blocks:          3       3
+		Cont. assignments:       2       3
+		Pseudo assignments:      2       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.riscv_alu_tb:sv
+Loading snapshot worklib.riscv_alu_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED: 30720 cases checked
+Simulation complete via $finish(1) at time 307200 NS + 0
+./riscv_alu_tb.sv:123         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 10, 2026 at 16:07:43 EST  (total: 00:00:01)

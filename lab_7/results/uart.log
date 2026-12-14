@@ -1,0 +1,16 @@
+xrun(64): 24.03-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s013: Started on Dec 14, 2026 at 01:31:15 EST
+xrun
+	-l results/uart.log
+	-sv
+	riscv_uart_tx.sv
+	riscv_uart_tx_props.sv
+	riscv_uart_tx_tb.sv
+Loading snapshot worklib.riscv_uart_tx_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN24.03.013_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED
+Simulation complete via $finish(1) at time 2780 NS + 0
+./riscv_uart_tx_tb.sv:138         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s013: Exiting on Dec 14, 2026 at 01:31:16 EST  (total: 00:00:01)

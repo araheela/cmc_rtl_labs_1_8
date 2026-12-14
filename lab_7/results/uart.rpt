@@ -1,0 +1,13 @@
+
+Results:
+  proven       a_idle_line
+  proven       a_start
+  proven       a_stay_idle
+  proven       a_frame_busy
+  proven       a_frame_line
+  proven       a_frame_end
+  covered      c_valid_busy
+  covered      c_back2back
+  unreachable  c_cnt_unused
+  proven       a_live_frame
+  proven       a_live_req

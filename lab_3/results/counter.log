@@ -1,0 +1,51 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 10, 2026 at 16:08:16 EST
+xrun
+	-l results/counter.log
+	riscv_counter.v
+	riscv_counter_tb.sv
+file: riscv_counter.v
+	module worklib.riscv_counter:v
+		errors: 0, warnings: 0
+file: riscv_counter_tb.sv
+	module worklib.riscv_counter_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.riscv_counter_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_counter:v <0x43c2a35a>
+			streams:  22, words:  7803
+		worklib.riscv_counter_tb:sv <0x63b7c984>
+			streams:  13, words: 14495
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              16      16
+		Scalar wires:           72       -
+		Vectored wires:          3       -
+		Always blocks:           5       5
+		Initial blocks:          9       9
+		Cont. assignments:      11      67
+		Pseudo assignments:      2       -
+		Process Clocks:          2       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.riscv_counter_tb:sv
+Loading snapshot worklib.riscv_counter_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *E,ERRSEV (./riscv_counter_tb.sv,38): (time 30 NS).
+riscv_counter_tb.check
+load 3 with i_en = 1, i_up = 1: load = 1, data = 3, en = 1, up = 1: o_count = a, expected 3
+xmsim: *E,ERRSEV (./riscv_counter_tb.sv,38): (time 40 NS).
+riscv_counter_tb.check
+load C with i_en = 1, i_up = 0: load = 1, data = c, en = 1, up = 0: o_count = 9, expected c
+TEST FAILED: 2 error(s)
+Simulation complete via $finish(1) at time 173 NS + 0
+./riscv_counter_tb.sv:89         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 10, 2026 at 16:08:17 EST  (total: 00:00:01)

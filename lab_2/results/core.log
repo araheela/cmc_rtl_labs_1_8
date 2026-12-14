@@ -1,0 +1,69 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 10, 2026 at 15:42:56 EST
+xrun
+	-l results/core.log
+	-f riscv_core.f
+		riscv_pkg.sv
+		riscv_dual_port_ram.sv
+		riscv_adder.sv
+		riscv_alu.sv
+		riscv_pc.sv
+		riscv_rf.sv
+		riscv_core_if.sv
+		riscv_core_id.sv
+		riscv_core_ex.sv
+		riscv_core_me.sv
+		riscv_core_wb.sv
+		riscv_core.sv
+		riscv_core_tb.sv
+file: riscv_adder.sv
+	module worklib.riscv_adder:sv
+		errors: 0, warnings: 0
+file: riscv_alu.sv
+	module worklib.riscv_alu:sv
+		errors: 0, warnings: 0
+file: riscv_rf.sv
+	module worklib.riscv_rf:sv
+		errors: 0, warnings: 0
+file: riscv_core_ex.sv
+	module worklib.riscv_core_ex:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.riscv_pkg:sv (package)
+		worklib.riscv_core_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_adder:sv <0x5145c7e7>
+			streams:   3, words:  1238
+		worklib.riscv_alu:sv <0x62182499>
+			streams:   4, words:  1972
+		worklib.riscv_core_ex:sv <0x011f5d2a>
+			streams:   9, words:  3402
+		worklib.riscv_rf:sv <0x39bc85cd>
+			streams:   6, words:  3339
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                12      12
+		Verilog packages:        1       1
+		Registers:             134     134
+		Scalar wires:           78       -
+		Vectored wires:        119       -
+		Always blocks:          14      14
+		Initial blocks:          9       9
+		Cont. assignments:      25      36
+		Pseudo assignments:     97       -
+		Process Clocks:          8       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.riscv_core_tb:sv
+Loading snapshot worklib.riscv_core_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED
+Simulation complete via $finish(1) at time 30200 NS + 0
+./riscv_core_tb.sv:153         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 10, 2026 at 15:42:57 EST  (total: 00:00:01)

@@ -1,0 +1,18 @@
+xrun(64): 24.03-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s013: Started on Dec 13, 2026 at 17:25:43 EST
+xrun
+	-l results/rtl.log
+	riscv_pkg.sv
+	riscv_adder.sv
+	riscv_alu.sv
+	riscv_core_ex.sv
+	riscv_core_ex_rand_tb.sv
+Loading snapshot worklib.riscv_core_ex_rand_tb:sv .................... Done
+SVSEED default: 1
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN24.03.013_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED: 2000 transactions checked
+Simulation complete via $finish(1) at time 20024 NS + 0
+./riscv_core_ex_rand_tb.sv:254         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s013: Exiting on Dec 13, 2026 at 17:25:45 EST  (total: 00:00:02)

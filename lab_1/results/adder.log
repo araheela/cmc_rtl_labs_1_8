@@ -1,0 +1,14 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 08, 2026 at 19:36:00 EST
+xrun
+	-l results/adder.log
+	riscv_adder.sv
+	riscv_adder_tb.sv
+Loading snapshot worklib.riscv_adder_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED
+Simulation complete via $finish(1) at time 40 NS + 0
+./riscv_adder_tb.sv:42         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 08, 2026 at 19:36:01 EST  (total: 00:00:01)

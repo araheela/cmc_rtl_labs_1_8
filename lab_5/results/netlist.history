@@ -1,0 +1,16 @@
+#e1(13Dec2026:15:58:52): source ./xcelium.d/env.d/env.history.13Dec2026_15_58_52
+s1(13Dec2026:15:58:52):  xrun -l results/rtl.log riscv_pkg.sv riscv_adder.sv riscv_alu.sv riscv_core_ex.sv riscv_core_ex_rand_tb.sv 
+#e2(13Dec2026:15:59:30): source ./xcelium.d/env.d/env.history.13Dec2026_15_59_30
+s2(13Dec2026:15:59:30):  xrun -l results/netlist.log -f netlist.f riscv_core_ex_rand_tb.sv 
+#e3(13Dec2026:15:59:51): source ./xcelium.d/env.d/env.history.13Dec2026_15_59_51
+s3(13Dec2026:15:59:51):  xrun -l results/netlist_sdf.log +define+SDF -f netlist.f riscv_core_ex_rand_tb.sv 
+#e4(13Dec2026:16:03:11): source ./xcelium.d/env.d/env.history.13Dec2026_16_03_11
+s4(13Dec2026:16:03:11):  xrun -l results/rtl.log riscv_pkg.sv riscv_adder.sv riscv_alu.sv riscv_core_ex.sv riscv_core_ex_rand_tb.sv 
+#e5(13Dec2026:16:03:39): source ./xcelium.d/env.d/env.history.13Dec2026_16_03_39
+s5(13Dec2026:16:03:39):  xrun -l results/netlist.log -f netlist.f riscv_core_ex_rand_tb.sv 
+#e6(13Dec2026:16:04:13): source ./xcelium.d/env.d/env.history.13Dec2026_16_04_13
+s6(13Dec2026:16:04:13):  xrun -l results/netlist_sdf.log +define+SDF -f netlist.f riscv_core_ex_rand_tb.sv 
+#e7(13Dec2026:17:25:43): source ./xcelium.d/env.d/env.history.13Dec2026_17_25_43
+s7(13Dec2026:17:25:43):  xrun -l results/rtl.log riscv_pkg.sv riscv_adder.sv riscv_alu.sv riscv_core_ex.sv riscv_core_ex_rand_tb.sv 
+#e8(13Dec2026:17:25:59): source ./xcelium.d/env.d/env.history.13Dec2026_17_25_59
+s8(13Dec2026:17:25:59):  xrun -l results/netlist.log -f netlist.f riscv_core_ex_rand_tb.sv 

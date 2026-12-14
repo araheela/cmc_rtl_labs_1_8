@@ -1,0 +1,1589 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 10, 2026 at 16:07:53 EST
+xrun
+	-l results/alu_buggy.log
+	riscv_pkg.sv
+	riscv_adder_buggy.sv
+	riscv_alu.sv
+	riscv_alu_tb.sv
+file: riscv_adder_buggy.sv
+	module worklib.riscv_adder:sv
+		errors: 0, warnings: 0
+file: riscv_alu.sv
+	module worklib.riscv_alu:sv
+		errors: 0, warnings: 0
+file: riscv_alu_tb.sv
+	module worklib.riscv_alu_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.riscv_pkg:sv (package)
+		worklib.riscv_alu_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_adder:sv <0x2a51cbb7>
+			streams:   3, words:   701
+		worklib.riscv_alu:sv <0x06d6a73a>
+			streams:   4, words:  1860
+		worklib.riscv_alu_tb:sv <0x5d122773>
+			streams:   7, words: 11175
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 3       3
+		Verilog packages:        1       1
+		Registers:              44      44
+		Scalar wires:            3       -
+		Vectored wires:         12       -
+		Always blocks:           2       2
+		Initial blocks:          3       3
+		Cont. assignments:       4       5
+		Pseudo assignments:      2       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.riscv_alu_tb:sv
+Loading snapshot worklib.riscv_alu_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 122970 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 0, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 122980 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 0, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 122990 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 0, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123 US).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 0, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123010 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 0, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123020 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 0, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123030 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 0, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123040 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 0, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123130 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 1, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123140 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 1, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123150 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 1, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123160 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 1, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123170 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 1, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123180 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 1, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123190 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 1, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123200 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 1, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123290 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 2, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123300 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 2, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123310 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 2, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123320 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 2, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123330 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 2, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123340 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 2, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123350 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 2, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123360 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 2, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123450 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 3, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123460 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 3, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123470 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 3, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123480 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 3, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123490 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 3, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123500 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 3, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123510 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 3, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123520 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 3, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123610 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 4, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123620 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 4, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123630 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 4, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123640 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 4, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123650 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 4, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123660 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 4, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123670 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 4, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123680 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 4, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123770 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 5, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123780 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 5, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123790 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 5, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123800 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 5, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123810 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 5, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123820 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 5, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123830 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 5, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123840 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 5, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123930 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 6, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123940 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 6, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123950 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 6, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123960 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 6, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123970 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 6, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123980 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 6, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 123990 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 6, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124 US).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 6, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124090 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 7, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124100 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 7, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124110 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 7, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124120 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 7, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124130 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 7, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124140 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 7, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124150 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 7, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124160 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 7, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124250 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 8, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124260 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 8, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124270 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 8, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124280 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 8, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124290 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 8, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124300 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 8, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124310 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 8, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124320 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 8, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124410 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 9, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124420 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 9, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124430 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 9, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124440 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 9, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124450 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 9, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124460 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 9, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124470 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 9, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124480 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = 9, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124570 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = a, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124580 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = a, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124590 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = a, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124600 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = a, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124610 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = a, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124620 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = a, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124630 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = a, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124640 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = a, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124730 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = b, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124740 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = b, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124750 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = b, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124760 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = b, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124770 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = b, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124780 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = b, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124790 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = b, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124800 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = b, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124890 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = c, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124900 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = c, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124910 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = c, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124920 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = c, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124930 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = c, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124940 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = c, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124950 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = c, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 124960 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = c, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125050 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = d, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125060 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = d, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125070 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = d, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125080 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = d, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125090 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = d, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125100 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = d, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125110 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = d, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125120 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = d, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125210 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = e, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125220 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = e, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125230 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = e, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125240 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = e, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125250 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = e, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125260 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = e, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125270 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = e, src2 = e: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125280 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = e, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125370 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = f, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125380 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = f, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125390 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = f, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125400 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = f, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125410 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = f, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125420 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = f, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125430 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = f, src2 = e: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125440 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 0, src1 = f, src2 = f: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125530 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 0, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125540 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 0, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125550 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 0, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125560 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 0, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125570 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 0, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125580 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 0, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125590 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 0, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125600 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 0, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125690 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 1, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125700 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 1, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125710 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 1, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125720 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 1, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125730 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 1, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125740 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 1, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125750 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 1, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125760 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 1, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125850 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 2, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125860 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 2, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125870 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 2, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125880 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 2, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125890 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 2, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125900 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 2, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125910 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 2, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 125920 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 2, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126010 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 3, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126020 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 3, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126030 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 3, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126040 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 3, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126050 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 3, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126060 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 3, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126070 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 3, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126080 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 3, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126170 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 4, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126180 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 4, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126190 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 4, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126200 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 4, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126210 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 4, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126220 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 4, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126230 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 4, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126240 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 4, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126330 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 5, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126340 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 5, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126350 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 5, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126360 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 5, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126370 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 5, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126380 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 5, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126390 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 5, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126400 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 5, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126490 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 6, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126500 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 6, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126510 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 6, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126520 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 6, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126530 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 6, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126540 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 6, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126550 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 6, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126560 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 6, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126650 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 7, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126660 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 7, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126670 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 7, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126680 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 7, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126690 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 7, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126700 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 7, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126710 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 7, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126720 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 7, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126810 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 8, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126820 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 8, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126830 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 8, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126840 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 8, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126850 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 8, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126860 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 8, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126870 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 8, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126880 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 8, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126970 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 9, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126980 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 9, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 126990 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 9, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127 US).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 9, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127010 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 9, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127020 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 9, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127030 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 9, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127040 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = 9, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127130 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = a, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127140 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = a, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127150 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = a, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127160 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = a, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127170 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = a, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127180 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = a, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127190 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = a, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127200 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = a, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127290 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = b, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127300 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = b, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127310 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = b, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127320 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = b, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127330 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = b, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127340 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = b, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127350 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = b, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127360 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = b, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127450 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = c, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127460 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = c, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127470 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = c, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127480 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = c, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127490 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = c, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127500 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = c, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127510 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = c, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127520 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = c, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127610 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = d, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127620 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = d, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127630 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = d, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127640 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = d, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127650 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = d, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127660 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = d, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127670 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = d, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127680 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = d, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127770 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = e, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127780 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = e, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127790 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = e, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127800 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = e, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127810 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = e, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127820 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = e, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127830 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = e, src2 = e: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127840 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = e, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127930 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = f, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127940 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = f, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127950 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = f, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127960 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = f, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127970 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = f, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127980 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = f, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 127990 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = f, src2 = e: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128 US).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 1, src1 = f, src2 = f: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128090 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 0, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128100 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 0, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128110 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 0, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128120 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 0, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128130 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 0, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128140 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 0, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128150 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 0, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128160 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 0, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128250 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 1, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128260 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 1, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128270 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 1, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128280 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 1, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128290 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 1, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128300 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 1, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128310 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 1, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128320 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 1, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128410 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 2, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128420 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 2, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128430 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 2, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128440 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 2, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128450 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 2, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128460 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 2, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128470 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 2, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128480 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 2, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128570 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 3, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128580 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 3, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128590 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 3, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128600 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 3, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128610 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 3, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128620 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 3, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128630 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 3, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128640 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 3, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128730 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 4, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128740 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 4, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128750 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 4, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128760 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 4, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128770 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 4, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128780 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 4, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128790 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 4, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128800 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 4, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128890 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 5, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128900 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 5, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128910 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 5, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128920 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 5, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128930 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 5, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128940 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 5, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128950 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 5, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 128960 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 5, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129050 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 6, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129060 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 6, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129070 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 6, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129080 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 6, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129090 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 6, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129100 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 6, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129110 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 6, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129120 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 6, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129210 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 7, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129220 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 7, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129230 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 7, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129240 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 7, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129250 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 7, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129260 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 7, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129270 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 7, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129280 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 7, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129370 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 8, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129380 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 8, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129390 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 8, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129400 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 8, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129410 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 8, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129420 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 8, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129430 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 8, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129440 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 8, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129530 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 9, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129540 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 9, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129550 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 9, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129560 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 9, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129570 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 9, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129580 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 9, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129590 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 9, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129600 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = 9, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129690 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = a, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129700 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = a, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129710 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = a, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129720 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = a, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129730 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = a, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129740 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = a, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129750 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = a, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129760 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = a, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129850 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = b, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129860 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = b, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129870 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = b, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129880 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = b, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129890 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = b, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129900 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = b, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129910 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = b, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 129920 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = b, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130010 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = c, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130020 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = c, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130030 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = c, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130040 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = c, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130050 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = c, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130060 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = c, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130070 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = c, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130080 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = c, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130170 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = d, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130180 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = d, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130190 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = d, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130200 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = d, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130210 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = d, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130220 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = d, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130230 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = d, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130240 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = d, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130330 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = e, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130340 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = e, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130350 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = e, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130360 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = e, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130370 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = e, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130380 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = e, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130390 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = e, src2 = e: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130400 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = e, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130490 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = f, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130500 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = f, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130510 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = f, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130520 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = f, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130530 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = f, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130540 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = f, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130550 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = f, src2 = e: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130560 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 2, src1 = f, src2 = f: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130650 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 0, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130660 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 0, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130670 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 0, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130680 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 0, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130690 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 0, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130700 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 0, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130710 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 0, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130720 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 0, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130810 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 1, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130820 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 1, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130830 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 1, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130840 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 1, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130850 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 1, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130860 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 1, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130870 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 1, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130880 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 1, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130970 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 2, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130980 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 2, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 130990 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 2, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131 US).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 2, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131010 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 2, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131020 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 2, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131030 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 2, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131040 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 2, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131130 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 3, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131140 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 3, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131150 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 3, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131160 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 3, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131170 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 3, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131180 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 3, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131190 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 3, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131200 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 3, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131290 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 4, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131300 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 4, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131310 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 4, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131320 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 4, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131330 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 4, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131340 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 4, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131350 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 4, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131360 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 4, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131450 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 5, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131460 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 5, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131470 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 5, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131480 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 5, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131490 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 5, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131500 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 5, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131510 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 5, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131520 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 5, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131610 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 6, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131620 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 6, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131630 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 6, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131640 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 6, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131650 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 6, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131660 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 6, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131670 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 6, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131680 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 6, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131770 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 7, src2 = 8: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131780 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 7, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131790 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 7, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131800 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 7, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131810 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 7, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131820 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 7, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131830 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 7, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131840 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 7, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131930 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 8, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131940 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 8, src2 = 9: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131950 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 8, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131960 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 8, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131970 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 8, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131980 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 8, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 131990 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 8, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132 US).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 8, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132090 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 9, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132100 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 9, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132110 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 9, src2 = a: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132120 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 9, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132130 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 9, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132140 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 9, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132150 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 9, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132160 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = 9, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132250 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = a, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132260 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = a, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132270 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = a, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132280 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = a, src2 = b: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132290 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = a, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132300 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = a, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132310 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = a, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132320 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = a, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132410 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = b, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132420 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = b, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132430 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = b, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132440 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = b, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132450 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = b, src2 = c: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132460 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = b, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132470 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = b, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132480 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = b, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132570 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = c, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132580 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = c, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132590 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = c, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132600 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = c, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132610 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = c, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132620 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = c, src2 = d: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132630 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = c, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132640 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = c, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132730 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = d, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132740 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = d, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132750 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = d, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132760 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = d, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132770 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = d, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132780 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = d, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132790 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = d, src2 = e: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132800 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = d, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132890 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = e, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132900 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = e, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132910 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = e, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132920 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = e, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132930 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = e, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132940 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = e, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132950 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = e, src2 = e: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 132960 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = e, src2 = f: got 0, expected 1
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 133050 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = f, src2 = 8: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 133060 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = f, src2 = 9: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 133070 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = f, src2 = a: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 133080 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = f, src2 = b: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 133090 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = f, src2 = c: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 133100 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = f, src2 = d: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 133110 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = f, src2 = e: got 1, expected 0
+xmsim: *E,ERRSEV (./riscv_alu_tb.sv,96): (time 133120 NS).
+riscv_alu_tb.check
+SLT, arith = 1, sign = 0, shamt = 3, src1 = f, src2 = f: got 1, expected 0
+TEST FAILED: 512 error(s)
+Simulation complete via $finish(1) at time 307200 NS + 0
+./riscv_alu_tb.sv:123         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 10, 2026 at 16:07:54 EST  (total: 00:00:01)

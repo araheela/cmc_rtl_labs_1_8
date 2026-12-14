@@ -1,0 +1,6 @@
+results/delay.log:Carry propagation: 0xFFFFFFFF + 1, output settled after 0.660 ns, 16 changes
+results/netlist.log:TEST PASSED: 2000 transactions checked
+results/netlist_sdf.log:TEST PASSED: 2000 transactions checked
+results/rtl.log:TEST PASSED: 2000 transactions checked
+results/sdf_2p1.log:TEST FAILED: 27 error(s) in 2000 transactions
+results/sdf_2p2.log:TEST PASSED: 2000 transactions checked

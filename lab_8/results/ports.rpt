@@ -1,0 +1,2 @@
+MRB check: ports
+Verdict: PASS (every port list matches the spec)

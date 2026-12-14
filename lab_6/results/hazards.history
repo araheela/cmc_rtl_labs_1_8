@@ -1,0 +1,32 @@
+#e1(13Dec2026:19:34:50): source ./xcelium.d/env.d/env.history.13Dec2026_19_34_50
+s1(13Dec2026:19:34:50):  xrun -l results/hazards.log -f riscv_core.f +PROG=riscv_hazards 
+#e2(13Dec2026:19:44:18): source ./xcelium.d/env.d/env.history.13Dec2026_19_44_18
+s2(13Dec2026:19:44:18):  xrun -f riscv_core.f +PROG=riscv_hazards 
+#e3(13Dec2026:19:44:56): source ./xcelium.d/env.d/env.history.13Dec2026_19_44_56
+s3(13Dec2026:19:44:56):  xrun -f riscv_core.f +PROG=riscv_fibo 
+#e4(13Dec2026:19:45:24): source ./xcelium.d/env.d/env.history.13Dec2026_19_45_24
+s4(13Dec2026:19:45:24):  xrun -f riscv_core.f +PROG=riscv_fibo_nops 
+#e5(13Dec2026:19:58:23): source ./xcelium.d/env.d/env.history.13Dec2026_19_58_23
+s5(13Dec2026:19:58:23):  xrun -f riscv_core.f +PROG=riscv_hazards 
+#e6(13Dec2026:20:03:16): source ./xcelium.d/env.d/env.history.13Dec2026_20_03_16
+s6(13Dec2026:20:03:16):  xrun -f riscv_core.f +PROG=riscv_hazards 
+#e7(13Dec2026:20:03:29): source ./xcelium.d/env.d/env.history.13Dec2026_20_03_29
+s7(13Dec2026:20:03:29):  xrun -f riscv_core.f +PROG=riscv_hazards 
+#e8(13Dec2026:20:04:21): source ./xcelium.d/env.d/env.history.13Dec2026_20_04_21
+s8(13Dec2026:20:04:21):  xrun -f riscv_core.f +PROG=riscv_fibo 
+#e9(13Dec2026:20:04:31): source ./xcelium.d/env.d/env.history.13Dec2026_20_04_31
+s9(13Dec2026:20:04:31):  xrun -f riscv_core.f +PROG=riscv_fibo_nops 
+#e10(13Dec2026:20:08:36): source ./xcelium.d/env.d/env.history.13Dec2026_20_08_36
+s10(13Dec2026:20:08:36):  xrun -f riscv_core.f +PROG=riscv_hazards 
+#e11(13Dec2026:20:08:45): source ./xcelium.d/env.d/env.history.13Dec2026_20_08_45
+s11(13Dec2026:20:08:45):  xrun -f riscv_core.f +PROG=riscv_fibo 
+#e12(13Dec2026:20:08:51): source ./xcelium.d/env.d/env.history.13Dec2026_20_08_51
+s12(13Dec2026:20:08:51):  xrun -f riscv_core.f +PROG=riscv_fibo_nops 
+#e13(13Dec2026:20:39:02): source ./xcelium.d/env.d/env.history.13Dec2026_20_39_02
+s13(13Dec2026:20:39:02):  xrun -f riscv_core.f +PROG=riscv_hazards 
+#e14(13Dec2026:20:39:15): source ./xcelium.d/env.d/env.history.13Dec2026_20_39_15
+s14(13Dec2026:20:39:15):  xrun -f riscv_core.f +PROG=riscv_fibo 
+#e15(13Dec2026:20:39:26): source ./xcelium.d/env.d/env.history.13Dec2026_20_39_26
+s15(13Dec2026:20:39:26):  xrun -f riscv_core.f +PROG=riscv_fibo_nops 
+#e16(13Dec2026:21:07:29): source ./xcelium.d/env.d/env.history.13Dec2026_21_07_29
+s16(13Dec2026:21:07:29):  xrun -l results/hazards.log -f riscv_core.f +PROG=riscv_hazards 

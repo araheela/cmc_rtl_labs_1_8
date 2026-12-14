@@ -1,0 +1,4 @@
+MRB check: decoder
+Results:
+  proven       a_sel_equal
+Verdict: PASS

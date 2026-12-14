@@ -1,0 +1,814 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 10, 2026 at 16:06:56 EST
+xrun
+	-l results/adder_buggy.log
+	riscv_pkg.sv
+	riscv_adder_buggy.sv
+	riscv_adder_tb.sv
+file: riscv_adder_buggy.sv
+	module worklib.riscv_adder:sv
+		errors: 0, warnings: 0
+file: riscv_adder_tb.sv
+	module worklib.riscv_adder_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.riscv_pkg:sv (package)
+		worklib.riscv_adder_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_adder:sv <0x2a51cbb7>
+			streams:   3, words:   701
+		worklib.riscv_adder_tb:sv <0x3ebd4068>
+			streams:   6, words:  7404
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Verilog packages:        1       1
+		Registers:              27      27
+		Scalar wires:            2       -
+		Vectored wires:          7       -
+		Initial blocks:          3       3
+		Cont. assignments:       3       3
+		Pseudo assignments:      1       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.riscv_adder_tb:sv
+Loading snapshot worklib.riscv_adder_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 90 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 0, b = 8: got 18, expected 08
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 100 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 0, b = 9: got 19, expected 09
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 110 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 0, b = a: got 1a, expected 0a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 120 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 0, b = b: got 1b, expected 0b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 130 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 0, b = c: got 1c, expected 0c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 140 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 0, b = d: got 1d, expected 0d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 150 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 0, b = e: got 1e, expected 0e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 160 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 0, b = f: got 1f, expected 0f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 250 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 1, b = 8: got 19, expected 09
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 260 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 1, b = 9: got 1a, expected 0a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 270 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 1, b = a: got 1b, expected 0b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 280 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 1, b = b: got 1c, expected 0c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 290 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 1, b = c: got 1d, expected 0d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 300 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 1, b = d: got 1e, expected 0e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 310 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 1, b = e: got 1f, expected 0f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 320 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 1, b = f: got 00, expected 10
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 410 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 2, b = 8: got 1a, expected 0a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 420 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 2, b = 9: got 1b, expected 0b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 430 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 2, b = a: got 1c, expected 0c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 440 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 2, b = b: got 1d, expected 0d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 450 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 2, b = c: got 1e, expected 0e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 460 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 2, b = d: got 1f, expected 0f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 470 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 2, b = e: got 00, expected 10
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 480 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 2, b = f: got 01, expected 11
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 570 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 3, b = 8: got 1b, expected 0b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 580 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 3, b = 9: got 1c, expected 0c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 590 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 3, b = a: got 1d, expected 0d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 600 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 3, b = b: got 1e, expected 0e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 610 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 3, b = c: got 1f, expected 0f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 620 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 3, b = d: got 00, expected 10
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 630 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 3, b = e: got 01, expected 11
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 640 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 3, b = f: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 730 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 4, b = 8: got 1c, expected 0c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 740 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 4, b = 9: got 1d, expected 0d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 750 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 4, b = a: got 1e, expected 0e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 760 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 4, b = b: got 1f, expected 0f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 770 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 4, b = c: got 00, expected 10
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 780 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 4, b = d: got 01, expected 11
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 790 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 4, b = e: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 800 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 4, b = f: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 890 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 5, b = 8: got 1d, expected 0d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 900 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 5, b = 9: got 1e, expected 0e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 910 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 5, b = a: got 1f, expected 0f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 920 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 5, b = b: got 00, expected 10
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 930 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 5, b = c: got 01, expected 11
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 940 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 5, b = d: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 950 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 5, b = e: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 960 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 5, b = f: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1050 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 6, b = 8: got 1e, expected 0e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1060 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 6, b = 9: got 1f, expected 0f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1070 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 6, b = a: got 00, expected 10
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1080 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 6, b = b: got 01, expected 11
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1090 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 6, b = c: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1100 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 6, b = d: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1110 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 6, b = e: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1120 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 6, b = f: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1210 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 7, b = 8: got 1f, expected 0f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1220 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 7, b = 9: got 00, expected 10
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1230 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 7, b = a: got 01, expected 11
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1240 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 7, b = b: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1250 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 7, b = c: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1260 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 7, b = d: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1270 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 7, b = e: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1280 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 7, b = f: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1370 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 8, b = 8: got 00, expected 10
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1380 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 8, b = 9: got 01, expected 11
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1390 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 8, b = a: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1400 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 8, b = b: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1410 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 8, b = c: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1420 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 8, b = d: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1430 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 8, b = e: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1440 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 8, b = f: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1530 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 9, b = 8: got 01, expected 11
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1540 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 9, b = 9: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1550 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 9, b = a: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1560 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 9, b = b: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1570 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 9, b = c: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1580 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 9, b = d: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1590 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 9, b = e: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1600 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = 9, b = f: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1690 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = a, b = 8: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1700 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = a, b = 9: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1710 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = a, b = a: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1720 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = a, b = b: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1730 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = a, b = c: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1740 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = a, b = d: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1750 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = a, b = e: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1760 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = a, b = f: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1850 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = b, b = 8: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1860 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = b, b = 9: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1870 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = b, b = a: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1880 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = b, b = b: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1890 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = b, b = c: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1900 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = b, b = d: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1910 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = b, b = e: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 1920 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = b, b = f: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2010 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = c, b = 8: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2020 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = c, b = 9: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2030 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = c, b = a: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2040 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = c, b = b: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2050 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = c, b = c: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2060 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = c, b = d: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2070 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = c, b = e: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2080 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = c, b = f: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2170 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = d, b = 8: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2180 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = d, b = 9: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2190 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = d, b = a: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2200 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = d, b = b: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2210 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = d, b = c: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2220 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = d, b = d: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2230 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = d, b = e: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2240 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = d, b = f: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2330 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = e, b = 8: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2340 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = e, b = 9: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2350 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = e, b = a: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2360 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = e, b = b: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2370 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = e, b = c: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2380 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = e, b = d: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2390 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = e, b = e: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2400 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = e, b = f: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2490 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = f, b = 8: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2500 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = f, b = 9: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2510 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = f, b = a: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2520 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = f, b = b: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2530 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = f, b = c: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2540 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = f, b = d: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2550 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = f, b = e: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2560 NS).
+riscv_adder_tb.check
+sign = 0, sub = 0, a = f, b = f: got 0e, expected 1e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2650 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 0, b = 8: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2660 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 0, b = 9: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2670 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 0, b = a: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2680 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 0, b = b: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2690 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 0, b = c: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2700 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 0, b = d: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2710 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 0, b = e: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2720 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 0, b = f: got 01, expected 11
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2810 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 1, b = 8: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2820 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 1, b = 9: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2830 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 1, b = a: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2840 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 1, b = b: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2850 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 1, b = c: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2860 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 1, b = d: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2870 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 1, b = e: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2880 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 1, b = f: got 02, expected 12
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2970 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 2, b = 8: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2980 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 2, b = 9: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 2990 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 2, b = a: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3 US).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 2, b = b: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3010 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 2, b = c: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3020 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 2, b = d: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3030 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 2, b = e: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3040 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 2, b = f: got 03, expected 13
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3130 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 3, b = 8: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3140 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 3, b = 9: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3150 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 3, b = a: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3160 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 3, b = b: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3170 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 3, b = c: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3180 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 3, b = d: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3190 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 3, b = e: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3200 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 3, b = f: got 04, expected 14
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3290 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 4, b = 8: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3300 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 4, b = 9: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3310 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 4, b = a: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3320 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 4, b = b: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3330 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 4, b = c: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3340 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 4, b = d: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3350 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 4, b = e: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3360 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 4, b = f: got 05, expected 15
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3450 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 5, b = 8: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3460 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 5, b = 9: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3470 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 5, b = a: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3480 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 5, b = b: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3490 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 5, b = c: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3500 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 5, b = d: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3510 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 5, b = e: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3520 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 5, b = f: got 06, expected 16
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3610 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 6, b = 8: got 0e, expected 1e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3620 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 6, b = 9: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3630 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 6, b = a: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3640 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 6, b = b: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3650 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 6, b = c: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3660 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 6, b = d: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3670 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 6, b = e: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3680 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 6, b = f: got 07, expected 17
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3770 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 7, b = 8: got 0f, expected 1f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3780 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 7, b = 9: got 0e, expected 1e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3790 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 7, b = a: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3800 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 7, b = b: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3810 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 7, b = c: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3820 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 7, b = d: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3830 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 7, b = e: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3840 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 7, b = f: got 08, expected 18
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3930 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 8, b = 8: got 10, expected 00
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3940 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 8, b = 9: got 0f, expected 1f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3950 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 8, b = a: got 0e, expected 1e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3960 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 8, b = b: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3970 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 8, b = c: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3980 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 8, b = d: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 3990 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 8, b = e: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4 US).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 8, b = f: got 09, expected 19
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4090 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 9, b = 8: got 11, expected 01
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4100 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 9, b = 9: got 10, expected 00
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4110 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 9, b = a: got 0f, expected 1f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4120 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 9, b = b: got 0e, expected 1e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4130 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 9, b = c: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4140 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 9, b = d: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4150 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 9, b = e: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4160 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = 9, b = f: got 0a, expected 1a
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4250 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = a, b = 8: got 12, expected 02
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4260 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = a, b = 9: got 11, expected 01
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4270 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = a, b = a: got 10, expected 00
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4280 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = a, b = b: got 0f, expected 1f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4290 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = a, b = c: got 0e, expected 1e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4300 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = a, b = d: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4310 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = a, b = e: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4320 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = a, b = f: got 0b, expected 1b
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4410 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = b, b = 8: got 13, expected 03
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4420 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = b, b = 9: got 12, expected 02
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4430 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = b, b = a: got 11, expected 01
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4440 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = b, b = b: got 10, expected 00
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4450 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = b, b = c: got 0f, expected 1f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4460 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = b, b = d: got 0e, expected 1e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4470 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = b, b = e: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4480 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = b, b = f: got 0c, expected 1c
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4570 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = c, b = 8: got 14, expected 04
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4580 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = c, b = 9: got 13, expected 03
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4590 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = c, b = a: got 12, expected 02
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4600 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = c, b = b: got 11, expected 01
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4610 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = c, b = c: got 10, expected 00
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4620 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = c, b = d: got 0f, expected 1f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4630 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = c, b = e: got 0e, expected 1e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4640 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = c, b = f: got 0d, expected 1d
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4730 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = d, b = 8: got 15, expected 05
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4740 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = d, b = 9: got 14, expected 04
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4750 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = d, b = a: got 13, expected 03
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4760 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = d, b = b: got 12, expected 02
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4770 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = d, b = c: got 11, expected 01
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4780 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = d, b = d: got 10, expected 00
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4790 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = d, b = e: got 0f, expected 1f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4800 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = d, b = f: got 0e, expected 1e
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4890 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = e, b = 8: got 16, expected 06
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4900 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = e, b = 9: got 15, expected 05
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4910 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = e, b = a: got 14, expected 04
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4920 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = e, b = b: got 13, expected 03
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4930 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = e, b = c: got 12, expected 02
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4940 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = e, b = d: got 11, expected 01
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4950 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = e, b = e: got 10, expected 00
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 4960 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = e, b = f: got 0f, expected 1f
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 5050 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = f, b = 8: got 17, expected 07
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 5060 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = f, b = 9: got 16, expected 06
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 5070 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = f, b = a: got 15, expected 05
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 5080 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = f, b = b: got 14, expected 04
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 5090 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = f, b = c: got 13, expected 03
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 5100 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = f, b = d: got 12, expected 02
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 5110 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = f, b = e: got 11, expected 01
+xmsim: *E,ERRSEV (./riscv_adder_tb.sv,46): (time 5120 NS).
+riscv_adder_tb.check
+sign = 0, sub = 1, a = f, b = f: got 10, expected 00
+TEST FAILED: 256 error(s)
+Simulation complete via $finish(1) at time 10240 NS + 0
+./riscv_adder_tb.sv:69         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 10, 2026 at 16:06:57 EST  (total: 00:00:01)

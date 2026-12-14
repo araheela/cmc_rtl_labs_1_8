@@ -1,0 +1,69 @@
+xrun(64): 24.03-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s013: Started on Dec 13, 2026 at 14:18:09 EST
+xrun
+	-l results/traffic_light.log
+	-coverage all
+	-covdut traffic_light
+	-covoverwrite
+	traffic_light.sv
+	traffic_light_tb.sv
+file: traffic_light.sv
+	module worklib.traffic_light:sv
+		errors: 0, warnings: 0
+file: traffic_light_tb.sv
+	module worklib.traffic_light_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		traffic_light_tb
+
+	Extracting FSMs for coverage:
+		worklib.traffic_light
+			FSM extracted for state register state
+	Total FSMs extracted = 1
+	Building instance overlay tables: ....................
+xmelab: *W,COVFDP: FSM description matching across instance of a module for "COVFDM" warning has been moved from elaboration to simulation dumping. To restore old matching behavior, use "set_backward_compat -COVFDM_during_elab". Also, it is recommended to use set_parameterized_module_coverage CCF command to avoid coverage loss due to FSM description difference across instances of a module.
+xmelab: *W,COVFHT: FSM hold transitions (transitions to the current state) are not extracted for any FSM in default mode.
+ Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.traffic_light:sv <0x15e61279>
+			streams:   6, words:  9258
+		worklib.traffic_light_tb:sv <0x11baa820>
+			streams:  15, words: 12669
+xmelab: *W,COVNOEN: By default, toggle coverage is not supported for systemverilog enumerated nets and variables. To enable toggle coverage of these objects, specify the 'set_toggle_scoring -sv_enum' command in the coverage configuration file.
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              21      21
+		Scalar wires:            6       -
+		Vectored wires:          4       -
+		Always blocks:           5       5
+		Initial blocks:          7       7
+		Pseudo assignments:      4       -
+		Process Clocks:          1       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.traffic_light_tb:sv
+Loading snapshot worklib.traffic_light_tb:sv .................... Done
+SVSEED default: 1
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN24.03.013_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED: 1079 cycles checked
+Simulation complete via $finish(1) at time 10810 NS + 0
+./traffic_light_tb.sv:100         $finish;
+xcelium> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  traffic_light_tb.UUT(traffic_light)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_683a78be_00000000.ucm
+  data               :  ./cov_work/scope/test/icc_683a78be_00000000.ucd
+TOOL:	xrun(64)	24.03-s013: Exiting on Dec 13, 2026 at 14:18:10 EST  (total: 00:00:01)

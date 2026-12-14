@@ -1,0 +1,3 @@
+results/adder.log:TEST PASSED
+results/alu.log:TEST PASSED
+results/pc.log:TEST PASSED

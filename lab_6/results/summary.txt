@@ -1,0 +1,6 @@
+results/fibo.log:Program done in 332 cycles
+results/fibo.log:TEST PASSED
+results/fibo_nops.log:Program done in 578 cycles
+results/fibo_nops.log:TEST PASSED
+results/hazards.log:Program done in 65 cycles
+results/hazards.log:TEST PASSED

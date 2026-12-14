@@ -1,0 +1,7 @@
+results/arbiter.rpt:Verdict: PASS
+results/checker.rpt:Verdict: PASS
+results/decoder.rpt:Verdict: PASS
+results/err_target.rpt:Verdict: PASS
+results/ports.rpt:Verdict: PASS (every port list matches the spec)
+results/slice.rpt:Verdict: PASS
+results/xbar.rpt:Verdict: FAIL (13 not proven or not covered)

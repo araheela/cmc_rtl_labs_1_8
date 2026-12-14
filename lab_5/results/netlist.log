@@ -1,0 +1,274 @@
+xrun(64): 24.03-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s013: Started on Dec 13, 2026 at 17:25:59 EST
+xrun
+	-l results/netlist.log
+	-f netlist.f
+		-nowarn SDFMRM
+		riscv_pkg.sv
+		outputs/riscv_core_ex_netlist.v
+		-v /CMC/kits/cadence/GPDK045/gsclib045_all_v4.4/gsclib045/verilog/slow_vdd1v2_basicCells.v
+	riscv_core_ex_rand_tb.sv
+file: outputs/riscv_core_ex_netlist.v
+	module worklib.riscv_adder_N32:v
+		errors: 0, warnings: 0
+	module worklib.riscv_alu:v
+		errors: 0, warnings: 0
+	module worklib.riscv_adder_N32_1:v
+		errors: 0, warnings: 0
+	module worklib.riscv_core_ex:v
+		errors: 0, warnings: 0
+file: riscv_core_ex_rand_tb.sv
+	module worklib.riscv_core_ex_rand_tb:sv
+		errors: 0, warnings: 0
+file: /CMC/kits/cadence/GPDK045/gsclib045_all_v4.4/gsclib045/verilog/slow_vdd1v2_basicCells.v
+	module slow_vdd1v2_basicCells.AND2X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AND2XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AND3XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AO21X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AO21XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AO22X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AO22XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI211X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI211XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI21X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI21X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI21X4:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI21XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI221X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI221X4:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI222X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI222XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI22X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI22XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI2BB1X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI2BB1X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI2BB1X4:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI2BB1XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI32X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI32X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.AOI32XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.BUFX2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.BUFX3:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.BUFX6:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.CLKAND2X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.CLKAND2X3:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.CLKBUFX6:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.CLKINVX12:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.CLKINVX4:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.CLKINVX6:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.CLKINVX8:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.DFFRHQX1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.INVX1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.INVX2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.INVX3:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.INVXL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.MX2X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.MX2XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.MXI2X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.MXI2XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND2BX1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND2BX2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND2BXL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND2X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND2X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND2X4:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND2X6:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND2XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND3BX1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND3BXL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND3X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND3XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NAND4XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR2BX1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR2X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR2X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR2X4:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR2XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR3BX1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR3BXL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR3X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR3X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR3XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR4BX2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.NOR4X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OA21X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OA21XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OA22X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OA22XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI211X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI211XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI21X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI21X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI21XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI221X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI222X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI22X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI22XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI2BB1X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI2BB1X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI2BB1XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI31X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI31X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OAI32X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OR2X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OR2XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OR3XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.OR4X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.SDFFRHQX1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.SDFFRXL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.XNOR2X1:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.XNOR2X2:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.XNOR2XL:v
+		errors: 0, warnings: 0
+	module slow_vdd1v2_basicCells.XOR2XL:v
+		errors: 0, warnings: 0
+	primitive slow_vdd1v2_basicCells.altos_dff_r_err:v
+		errors: 0, warnings: 0
+	primitive slow_vdd1v2_basicCells.altos_dff_r:v
+		errors: 0, warnings: 0
+		Caching library 'slow_vdd1v2_basicCells' ....... Done
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		riscv_pkg
+		riscv_core_ex_rand_tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_core_ex:v <0x30d23e40>
+			streams:   0, words:     0
+		worklib.riscv_core_ex_rand_tb:sv <0x77e2c988>
+			streams:  32, words: 29649
+		slow_vdd1v2_basicCells.SDFFRXL:v <0x16bd1e68>
+			streams:   0, words:     0
+		slow_vdd1v2_basicCells.DFFRHQX1:v <0x3d8b72cf>
+			streams:   0, words:     0
+		slow_vdd1v2_basicCells.SDFFRHQX1:v <0x24269cbd>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                       Instances  Unique
+		Modules:                   2,245     104
+		Verilog packages:              1       1
+		UDPs:                        144       2
+		Primitives:                5,815       5
+		Timing outputs:            2,240      89
+		Registers:                   131      79
+		Scalar wires:              2,330       -
+		Expanded wires:              237      10
+		Always blocks:                 1       1
+		Initial blocks:                5       5
+		Cont. assignments:             0       1
+		Pseudo assignments:           14       -
+		Timing checks:               904       -
+		Delayed tcheck signals:      208     107
+		SV Class declarations:         1       1
+		SV Class specializations:      1       1
+		Simulation timescale:        1ps
+	Writing initial simulation snapshot: worklib.riscv_core_ex_rand_tb:sv
+Loading snapshot worklib.riscv_core_ex_rand_tb:sv .................... Done
+SVSEED default: 1
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN24.03.013_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED: 2000 transactions checked
+Simulation complete via $finish(1) at time 20024 NS + 0
+./riscv_core_ex_rand_tb.sv:254         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s013: Exiting on Dec 13, 2026 at 17:26:00 EST  (total: 00:00:01)

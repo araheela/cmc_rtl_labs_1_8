@@ -1,0 +1,35 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 10, 2026 at 15:43:06 EST
+xrun
+	-l results/uart.log
+	riscv_uart_tx.sv
+	riscv_uart_tx_tb.sv
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.riscv_uart_tx_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              21      21
+		Scalar wires:            9       -
+		Vectored wires:          1       -
+		Always blocks:           3       3
+		Initial blocks:          7       7
+		Parallel blocks:         4       4
+		Cont. assignments:       2       2
+		Pseudo assignments:      3       -
+		Process Clocks:          1       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.riscv_uart_tx_tb:sv
+Loading snapshot worklib.riscv_uart_tx_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED
+Simulation complete via $finish(1) at time 2780 NS + 0
+./riscv_uart_tx_tb.sv:138         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 10, 2026 at 15:43:07 EST  (total: 00:00:01)

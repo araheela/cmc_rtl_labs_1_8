@@ -1,0 +1,14 @@
+hazard     period 2.0  ns   slack     0.0 ps   area  18039.8 um2
+hazard     period 1.8  ns   slack     0.0 ps   area  18612.4 um2
+hazard     period 1.7  ns   slack     0.0 ps   area  19414.2 um2
+hazard     period 1.6  ns   slack   -90.0 ps   area  20033.2 um2
+nohazard   period 1.4  ns   slack     0.0 ps   area  17937.4 um2
+nohazard   period 1.3  ns   slack   -59.0 ps   area  18648.0 um2
+beq        period 1.4  ns   slack  -286.7 ps   area  19771.9 um2
+beq        period 1.3  ns   slack  -398.6 ps   area  19623.7 um2
+beq        period 1.2  ns   slack  -483.5 ps   area  19647.0 um2
+nohazard   period 1.4  ns   slack     0.0 ps   area  17937.4 um2
+nohazard   period 1.3  ns   slack   -59.0 ps   area  18648.0 um2
+beq        period 1.4  ns   slack  -286.7 ps   area  19771.9 um2
+beq        period 1.3  ns   slack  -398.6 ps   area  19623.7 um2
+beq        period 1.2  ns   slack  -483.5 ps   area  19647.0 um2

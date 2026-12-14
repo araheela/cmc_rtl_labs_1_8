@@ -1,0 +1,48 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 08, 2026 at 19:38:46 EST
+xrun
+	-l results/pc.log
+	riscv_pkg.sv
+	riscv_pc.sv
+	riscv_pc_tb.sv
+file: riscv_pc.sv
+	module worklib.riscv_pc:sv
+		errors: 0, warnings: 0
+file: riscv_pc_tb.sv
+	module worklib.riscv_pc_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.riscv_pkg:sv (package)
+		worklib.riscv_pc_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_pc:sv <0x62859543>
+			streams:   4, words:   886
+		worklib.riscv_pc_tb:sv <0x35412222>
+			streams:  11, words:  8435
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Verilog packages:        1       1
+		Registers:              14      14
+		Scalar wires:            4       -
+		Vectored wires:          7       -
+		Always blocks:           2       2
+		Initial blocks:          7       7
+		Cont. assignments:       2       3
+		Pseudo assignments:      2       -
+		Process Clocks:          1       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.riscv_pc_tb:sv
+Loading snapshot worklib.riscv_pc_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED
+Simulation complete via $finish(1) at time 50 NS + 0
+./riscv_pc_tb.sv:58         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 08, 2026 at 19:38:47 EST  (total: 00:00:01)

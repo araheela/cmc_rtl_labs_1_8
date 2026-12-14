@@ -1,0 +1,8 @@
+MRB check: slice
+Results:
+  proven       a_ready_equal
+  proven       a_valid_equal
+  proven       a_data_equal
+  covered      c_full
+  covered      c_push_pop
+Verdict: PASS

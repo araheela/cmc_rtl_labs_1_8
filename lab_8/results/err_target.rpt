@@ -1,0 +1,7 @@
+MRB check: err_target
+Results:
+  proven       a_req_ready_equal
+  proven       a_rsp_valid_equal
+  proven       a_rsp_equal
+  covered      c_response
+Verdict: PASS

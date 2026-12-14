@@ -1,0 +1,19 @@
+results/alu.log:	-coverage u
+results/alu.log:	Enabling instrumentation for coverage types: functional
+results/alu.log:xmelab: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+results/alu.log:Phase 1 ($urandom):       functional coverage  69.75 %
+results/alu.log:Phase 2 (constrained):    functional coverage 100.00 %
+results/alu.log:TEST PASSED: 4000 transactions checked
+results/alu.log:xmsim: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+results/alu.log:xmsim: *W,CGPIZE: Instance coverage for covergroup instance "cov" will not be dumped to database as per_instance option value is set to 0:./riscv_alu_tb.sv, 118.
+results/alu.log:coverage setup:
+results/alu.log:coverage files:
+results/traffic_light.log:	-coverage all
+results/traffic_light.log:	Extracting FSMs for coverage:
+results/traffic_light.log:xmelab: *W,COVFDP: FSM description matching across instance of a module for "COVFDM" warning has been moved from elaboration to simulation dumping. To restore old matching behavior, use "set_backward_compat -COVFDM_during_elab". Also, it is recommended to use set_parameterized_module_coverage CCF command to avoid coverage loss due to FSM description difference across instances of a module.
+results/traffic_light.log:	Enabling instrumentation for coverage types: block expression FSM toggle functional
+results/traffic_light.log:xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+results/traffic_light.log:xmelab: *W,COVNOEN: By default, toggle coverage is not supported for systemverilog enumerated nets and variables. To enable toggle coverage of these objects, specify the 'set_toggle_scoring -sv_enum' command in the coverage configuration file.
+results/traffic_light.log:TEST PASSED: 1079 cycles checked
+results/traffic_light.log:coverage setup:
+results/traffic_light.log:coverage files:

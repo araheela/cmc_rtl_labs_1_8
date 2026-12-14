@@ -1,0 +1,7 @@
+MRB check: arbiter
+Results:
+  proven       a_grant2_equal
+  proven       a_grant3_equal
+  covered      c_held3
+  covered      c_grant3_last
+Verdict: PASS

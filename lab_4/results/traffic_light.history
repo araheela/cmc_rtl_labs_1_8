@@ -1,0 +1,4 @@
+#e1(13Dec2026:14:14:53): source ./xcelium.d/env.d/env.history.13Dec2026_14_14_53
+s1(13Dec2026:14:14:53):  xrun -l results/alu.log -coverage u -covoverwrite riscv_pkg.sv riscv_adder.sv riscv_alu.sv riscv_alu_tb.sv 
+#e2(13Dec2026:14:18:09): source ./xcelium.d/env.d/env.history.13Dec2026_14_18_09
+s2(13Dec2026:14:18:09):  xrun -l results/traffic_light.log -coverage all -covdut traffic_light -covoverwrite traffic_light.sv traffic_light_tb.sv 

@@ -1,0 +1,51 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 10, 2026 at 16:08:06 EST
+xrun
+	-l results/rf.log
+	riscv_pkg.sv
+	riscv_rf.sv
+	riscv_rf_tb.sv
+file: riscv_rf.sv
+	module worklib.riscv_rf:sv
+		errors: 0, warnings: 0
+file: riscv_rf_tb.sv
+            vector_t vectors [] = '{
+                                |
+xmvlog: *W,VARIST (riscv_rf_tb.sv,71|32): Local static variable with initializer requires 'static' keyword.
+	module worklib.riscv_rf_tb:sv
+		errors: 0, warnings: 1
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.riscv_pkg:sv (package)
+		worklib.riscv_rf_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_rf:sv <0x20e847a3>
+			streams:   6, words:  3163
+		worklib.riscv_rf_tb:sv <0x6828441c>
+			streams:  16, words: 19103
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Verilog packages:        1       1
+		Registers:              29      29
+		Scalar wires:            3       -
+		Vectored wires:         10       -
+		Always blocks:           2       2
+		Initial blocks:         11      11
+		Cont. assignments:       2       2
+		Pseudo assignments:      3       -
+		Process Clocks:          1       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.riscv_rf_tb:sv
+Loading snapshot worklib.riscv_rf_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED: 13 vectors
+Simulation complete via $finish(1) at time 140 NS + 0
+./riscv_rf_tb.sv:93         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 10, 2026 at 16:08:07 EST  (total: 00:00:01)

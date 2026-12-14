@@ -1,0 +1,33 @@
+xrun(64): 24.03-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s013: Started on Dec 13, 2026 at 21:07:49 EST
+xrun
+	-l results/fibo_nops.log
+	-f riscv_core.f
+		riscv_pkg.sv
+		riscv_dual_port_ram.sv
+		riscv_adder.sv
+		riscv_alu.sv
+		riscv_pc.sv
+		riscv_rf.sv
+		riscv_core_if.sv
+		riscv_core_id.sv
+		riscv_core_ex.sv
+		riscv_core_me.sv
+		riscv_core_wb.sv
+		riscv_core.sv
+		riscv_core_tb.sv
+	+PROG=riscv_fibo_nops
+
+   User defined plus("+") options:
+	+PROG=riscv_fibo_nops
+
+Loading snapshot worklib.riscv_core_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN24.03.013_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+riscv_fibo_nops: 183 writes and 25 stores checked, 0 errors
+Program done in 578 cycles
+TEST PASSED
+Simulation complete via $finish(1) at time 5995 NS + 0
+./riscv_core_tb.sv:189         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s013: Exiting on Dec 13, 2026 at 21:07:49 EST  (total: 00:00:00)

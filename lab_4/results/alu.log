@@ -1,0 +1,81 @@
+xrun(64): 24.03-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s013: Started on Dec 13, 2026 at 14:14:53 EST
+xrun
+	-l results/alu.log
+	-coverage u
+	-covoverwrite
+	riscv_pkg.sv
+	riscv_adder.sv
+	riscv_alu.sv
+	riscv_alu_tb.sv
+file: riscv_pkg.sv
+	package worklib.riscv_pkg:sv
+		errors: 0, warnings: 0
+file: riscv_adder.sv
+	module worklib.riscv_adder:sv
+		errors: 0, warnings: 0
+file: riscv_alu.sv
+	module worklib.riscv_alu:sv
+		errors: 0, warnings: 0
+file: riscv_alu_tb.sv
+	module worklib.riscv_alu_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		riscv_pkg
+		riscv_alu_tb
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: functional
+	Generating native compiled code:
+		worklib.riscv_adder:sv <0x38c2c81c>
+			streams:   2, words:  1374
+		worklib.riscv_alu:sv <0x589a78dd>
+			streams:   4, words:  1952
+		worklib.riscv_alu_tb:sv <0x5d603418>
+			streams:  23, words: 29511
+		worklib.riscv_pkg:sv <0x2f0da289>
+			streams:   0, words:     0
+	Building instance specific data structures.
+xmelab: *W,CGPIDF: Covergroup "per_instance" option , by default, is set as 0.
+xmelab: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                     3       3
+		Verilog packages:            1       1
+		Registers:                  47      53
+		Scalar wires:                3       -
+		Vectored wires:             10       -
+		Always blocks:               3       3
+		Initial blocks:              4       4
+		Cont. assignments:           2       3
+		Pseudo assignments:          8       -
+		Covergroup Instances:        0       1
+		SV Class declarations:       1       1
+		SV Class specializations:    1       1
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.riscv_alu_tb:sv
+Loading snapshot worklib.riscv_alu_tb:sv .................... Done
+SVSEED default: 1
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN24.03.013_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+Phase 1 ($urandom):       functional coverage  69.75 %
+Phase 2 (constrained):    functional coverage 100.00 %
+TEST PASSED: 4000 transactions checked
+Simulation complete via $finish(1) at time 40 US + 0
+./riscv_alu_tb.sv:215         $finish;
+xcelium> exit
+xmsim: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+xmsim: *W,CGPIZE: Instance coverage for covergroup instance "cov" will not be dumped to database as per_instance option value is set to 0:./riscv_alu_tb.sv, 118.
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  riscv_alu_tb(riscv_alu_tb)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_00000000_2d0e0bbf.ucm
+  data               :  ./cov_work/scope/test/icc_00000000_2d0e0bbf.ucd
+TOOL:	xrun(64)	24.03-s013: Exiting on Dec 13, 2026 at 14:14:56 EST  (total: 00:00:03)

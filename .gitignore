@@ -1,0 +1,7 @@
+lab_6\logs\beq_1.2.log
+lab_6\logs\beq_1.3.log
+lab_6\logs\beq_1.4.log
+logs/
+reports/
+xcelium.d/
+*.sdf

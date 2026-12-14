@@ -1,0 +1,171 @@
+xrun(64): 24.03-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s013: Started on Dec 13, 2026 at 17:26:31 EST
+xrun
+	-l results/delay.log
+	+define+SDF
+	-f netlist.f
+		-nowarn SDFMRM
+		riscv_pkg.sv
+		outputs/riscv_core_ex_netlist.v
+		-v /CMC/kits/cadence/GPDK045/gsclib045_all_v4.4/gsclib045/verilog/slow_vdd1v2_basicCells.v
+	riscv_core_ex_delay_tb.sv
+file: riscv_core_ex_delay_tb.sv
+	module worklib.riscv_core_ex_delay_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'slow_vdd1v2_basicCells' ....... Done
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		riscv_pkg
+		riscv_core_ex_delay_tb
+	Reading SDF file from location "outputs/riscv_core_ex.sdf"
+	Annotating SDF timing data:
+		Compiled SDF file:     riscv_core_ex.sdf.X
+		Log file:              sdf.log
+		Backannotation scope:  riscv_core_ex_delay_tb.UUT
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[0]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25480>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[1]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25504>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[2]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25528>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[3]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25552>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[4]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25576>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[6]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25600>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[7]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25624>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[8]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25648>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[9]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25672>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[10]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25696>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[12]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25720>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[13]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25744>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[16]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25768>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[17]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25792>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[18]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25816>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[19]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25840>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[20]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25864>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[21]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25888>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[22]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25912>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[23]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25936>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[24]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25960>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[25]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 25984>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[26]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26008>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[27]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26032>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[28]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26056>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[29]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26080>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[30]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26104>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[31]  of module SDFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26128>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.o_mem_read_reg of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26150>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.o_mem_write_reg of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26168>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_rd_addr_reg[0]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26186>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_rd_addr_reg[1]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26204>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_rd_addr_reg[2]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26222>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_rd_addr_reg[3]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26240>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_rd_addr_reg[4]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26258>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.o_reg_write_reg of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26276>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[0]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26294>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[1]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26312>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[2]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26330>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[3]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26348>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[4]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26366>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[5]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26384>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[6]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26402>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[7]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26420>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[8]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26438>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[9]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26456>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[10]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26474>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[11]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26492>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[12]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26510>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[13]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26528>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[14]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26546>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[15]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26564>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[16]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26582>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[17]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26600>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[18]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26618>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[19]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26636>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[20]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26654>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[21]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26672>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[22]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26690>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[23]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26708>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[24]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26726>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[25]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26744>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[26]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26762>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[27]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26780>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[28]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26798>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[29]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26816>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[30]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26834>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.054)) of instance riscv_core_ex_delay_tb.UUT.\o_store_data_reg[31]  of module DFFRHQX1 <./outputs/riscv_core_ex.sdf, line 26852>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.049)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[14]  of module SDFFRXL <./outputs/riscv_core_ex.sdf, line 28434>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.049)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[11]  of module SDFFRXL <./outputs/riscv_core_ex.sdf, line 28562>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.049)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[5]  of module SDFFRXL <./outputs/riscv_core_ex.sdf, line 28588>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge CK) (0) (0.049)) of instance riscv_core_ex_delay_tb.UUT.\o_alu_result_reg[15]  of module SDFFRXL <./outputs/riscv_core_ex.sdf, line 28614>.
+	Annotation completed with 0 Errors and 72 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 5640    	 No. of Disabled Pathdelays = 0        Annotated = 100.00% (5640/5640) 
+		 No. of Tchecks    = 632     	 No. of Disabled Tchecks    = 0        Annotated = 43.04% (272/632) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	          5640	             0	              5640	                100.00
+		       $hold	            72	             0	                 0	                  0.00
+		      $width	           216	             0	                 0	                  0.00
+		   $recovery	            72	             0	                 0	                  0.00
+		  $setuphold	           272	             0	               272	                100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_core_ex:v <0x001d89ea>
+			streams:   0, words:     0
+		worklib.riscv_core_ex_delay_tb:sv <0x3141627f>
+			streams:  12, words: 18089
+		slow_vdd1v2_basicCells.SDFFRXL:v <0x0a17d6de>
+			streams:   0, words:     0
+		slow_vdd1v2_basicCells.DFFRHQX1:v <0x2752189d>
+			streams:   0, words:     0
+		slow_vdd1v2_basicCells.SDFFRHQX1:v <0x38fea870>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                     Instances  Unique
+		Modules:                 2,245     104
+		Verilog packages:            1       1
+		UDPs:                      144       2
+		Primitives:              5,815       5
+		Timing outputs:          1,898       9
+		Registers:                  96      29
+		Scalar wires:            1,984       -
+		Expanded wires:            136       6
+		Vectored wires:              1       -
+		Always blocks:               1       1
+		Initial blocks:              7       7
+		Cont. assignments:           1       2
+		Pseudo assignments:          1       -
+		Timing checks:             904      96
+		Interconnect:            5,498       -
+		Delayed tcheck signals:    208       -
+		Simulation timescale:      1ps
+	Writing initial simulation snapshot: worklib.riscv_core_ex_delay_tb:sv
+Loading snapshot worklib.riscv_core_ex_delay_tb:sv .................... Done
+SVSEED default: 1
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN24.03.013_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+Carry propagation: 0xFFFFFFFF + 1, output settled after 0.660 ns, 16 changes
+  bit  0 last changed after 0.430 ns
+  bit  4 last changed after 0.520 ns
+  bit  8 last changed after 0.590 ns
+  bit 12 last changed after 0.580 ns
+  bit 16 last changed after 0.600 ns
+  bit 20 last changed after 0.650 ns
+  bit 24 last changed after 0.630 ns
+  bit 28 last changed after 0.650 ns
+ADD   worst 0.650 ns  average 0.560 ns
+SUB   worst 0.670 ns  average 0.572 ns
+SLT   worst 0.650 ns  average 0.287 ns
+SLL   worst 0.640 ns  average 0.582 ns
+SRL   worst 0.660 ns  average 0.582 ns
+SRA   worst 0.660 ns  average 0.586 ns
+XOR   worst 0.570 ns  average 0.517 ns
+OR    worst 0.560 ns  average 0.479 ns
+AND   worst 0.540 ns  average 0.468 ns
+Simulation complete via $finish(1) at time 45110 NS + 0
+./riscv_core_ex_delay_tb.sv:101         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s013: Exiting on Dec 13, 2026 at 17:26:33 EST  (total: 00:00:02)

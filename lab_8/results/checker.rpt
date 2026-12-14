@@ -1,0 +1,22 @@
+MRB check: checker
+Score:
+  ok   mrb_score_tgt BUG=0 (correct design: no assertion may fail)
+         not covered: all_ids_outstanding
+  ok   mrb_score_tgt BUG=1 (faulty design: an assertion must fail)
+         failed: g_target.rsp_hold
+  ok   mrb_score_tgt BUG=2 (faulty design: an assertion must fail)
+         failed: g_target.rsp_hold, g_target.rsp_id_outstanding, g_target.rsp_write_data
+  ok   mrb_score_tgt BUG=3 (faulty design: an assertion must fail)
+         failed: g_target.rsp_write_data
+  ok   mrb_score_tgt BUG=4 (faulty design: an assertion must fail)
+         failed: g_target.rsp_error_data
+  ok   mrb_score_tgt BUG=5 (faulty design: an assertion must fail)
+         failed: g_target.rsp_hold, g_target.rsp_id_outstanding
+  ok   mrb_score_init BUG=0 (correct design: no assertion may fail)
+  ok   mrb_score_init BUG=1 (faulty design: an assertion must fail)
+         failed: g_initiator.req_hold
+  ok   mrb_score_init BUG=2 (faulty design: an assertion must fail)
+         failed: g_initiator.req_hold
+  ok   mrb_score_init BUG=3 (faulty design: an assertion must fail)
+         failed: g_initiator.req_id_available
+Verdict: PASS

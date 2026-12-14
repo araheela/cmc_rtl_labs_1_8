@@ -1,0 +1,52 @@
+xrun(64): 25.09-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	25.09-s001: Started on Dec 10, 2026 at 16:06:37 EST
+xrun
+	-l results/adder.log
+	riscv_pkg.sv
+	riscv_adder.sv
+	riscv_adder_tb.sv
+file: riscv_pkg.sv
+	package worklib.riscv_pkg:sv
+		errors: 0, warnings: 0
+file: riscv_adder.sv
+	module worklib.riscv_adder:sv
+		errors: 0, warnings: 0
+file: riscv_adder_tb.sv
+	module worklib.riscv_adder_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		worklib.riscv_pkg:sv (package)
+		worklib.riscv_adder_tb:sv (module)
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.riscv_adder:sv <0x5d8e5dc7>
+			streams:   2, words:   813
+		worklib.riscv_adder_tb:sv <0x3ebd4068>
+			streams:   6, words:  7404
+		worklib.riscv_pkg:sv <0x5a1c3b5a>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Verilog packages:        1       1
+		Registers:              27      27
+		Scalar wires:            2       -
+		Vectored wires:          5       -
+		Always blocks:           1       1
+		Initial blocks:          3       3
+		Cont. assignments:       1       1
+		Pseudo assignments:      1       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.riscv_adder_tb:sv
+Loading snapshot worklib.riscv_adder_tb:sv .................... Done
+xcelium> source /CMC/tools/cadence/XCELIUMMAIN25.09.001_lnx86/tools/xcelium/files/xmsimrc
+xcelium> run
+TEST PASSED: 1024 cases checked
+Simulation complete via $finish(1) at time 10240 NS + 0
+./riscv_adder_tb.sv:69         $finish;
+xcelium> exit
+TOOL:	xrun(64)	25.09-s001: Exiting on Dec 10, 2026 at 16:06:38 EST  (total: 00:00:01)
